@@ -46,9 +46,9 @@ export default function Bio() {
             {/* Credentials / stats */}
             <div className="mt-12 grid grid-cols-3 gap-6 border-t border-white/10 pt-10">
               {[
-                { value: '120+', label: 'Bespoke Pieces' },
+                { value: '30+', label: 'Bespoke Pieces' },
                 { value: '8',    label: 'Collections'    },
-                { value: '12y',  label: 'Experience'     },
+                { value: '10y',  label: 'Experience'     },
               ].map(({ value, label }) => (
                 <div key={label}>
                   <p className="font-heading text-3xl text-accent">{value}</p>
