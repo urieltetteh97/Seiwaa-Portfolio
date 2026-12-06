@@ -82,13 +82,13 @@ export default function Work() {
 
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-14">
-          <div>
+          <div data-reveal>
             <p className="eyebrow mb-3">Selected Works</p>
             <h2 className="font-heading text-4xl md:text-5xl text-canvas">The Collection</h2>
           </div>
 
           {/* Filter tabs */}
-          <div className="flex flex-wrap gap-3">
+          <div data-reveal className="flex flex-wrap gap-3">
             {CATEGORIES.map(cat => (
               <button
                 key={cat}
@@ -125,6 +125,7 @@ function WorkCard({ work, onImageClick }) {
   return (
     <article 
       onClick={() => onImageClick(work)}
+      data-reveal
       className="group relative bg-ink overflow-hidden aspect-[3/4] cursor-pointer"
     >
       {/* Image */}

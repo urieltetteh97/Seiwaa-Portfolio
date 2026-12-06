@@ -3,7 +3,7 @@ export default function Footer() {
 
   return (
     <footer className="border-t border-white/5 py-10">
-      <div className="section-wrapper flex flex-col md:flex-row items-center justify-between gap-4">
+      <div data-reveal className="section-wrapper flex flex-col md:flex-row items-center justify-between gap-4">
         <p className="eyebrow text-mist/50">
           © {year} Seiwaa. All rights reserved.
         </p>

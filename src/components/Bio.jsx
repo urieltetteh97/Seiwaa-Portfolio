@@ -8,7 +8,7 @@ export default function Bio() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24 items-center">
 
           {/* Portrait */}
-          <div className="relative">
+          <div data-reveal className="relative">
             {/* Decorative frame offset */}
             <div className="absolute -top-4 -left-4 w-full h-full border border-accent/30 pointer-events-none" />
             <img
@@ -19,7 +19,7 @@ export default function Bio() {
           </div>
 
           {/* Text */}
-          <div>
+          <div data-reveal>
             <p className="eyebrow mb-4">About</p>
             <h2 className="font-heading text-4xl md:text-5xl text-canvas mb-8">
               The designer behind the stitch.

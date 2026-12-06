@@ -21,7 +21,7 @@ export default function Contact() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
 
           {/* Left — info */}
-          <div>
+          <div data-reveal>
             <p className="eyebrow mb-4">Get in Touch</p>
             <h2 className="font-heading text-4xl md:text-5xl text-canvas mb-8">
               Let's make something for you.
@@ -52,7 +52,7 @@ export default function Contact() {
           </div>
 
           {/* Right — form */}
-          <div>
+          <div data-reveal>
             {sent ? (
               <div className="flex flex-col items-start justify-center h-full">
                 <p className="font-heading text-3xl text-accent mb-3">Thank you.</p>

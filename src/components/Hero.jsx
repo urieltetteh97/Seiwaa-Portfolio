@@ -3,7 +3,7 @@ export default function Hero() {
     <section className="relative flex flex-col justify-end min-h-screen pt-16 overflow-hidden">
 
       {/* Background image placeholder — replace src with actual hero photo */}
-      <div className="absolute inset-0 bg-ink">
+      <div data-reveal className="absolute inset-0 bg-ink">
         <img
           src="/images/hero.jpg"
           alt="Hero"
@@ -15,19 +15,20 @@ export default function Hero() {
 
       {/* Content */}
       <div className="relative section-wrapper pb-20 md:pb-28">
-        <p className="eyebrow mb-6">Fashion Designer · Accra, Ghana</p>
+        <p data-reveal className="eyebrow mb-6">Fashion Designer · Accra, Ghana</p>
 
-        <h1 className="font-heading text-5xl md:text-7xl lg:text-8xl text-canvas leading-none max-w-3xl">
+        <h1 data-reveal className="font-heading text-5xl md:text-7xl lg:text-8xl text-canvas leading-none max-w-3xl">
           Craft that moves{' '}
           <span className="text-accent italic">with you.</span>
         </h1>
 
-        <p className="mt-6 max-w-md text-mist text-base md:text-lg leading-relaxed">
+        <p data-reveal className="mt-6 max-w-md text-mist text-base md:text-lg leading-relaxed">
           Bespoke collections rooted in texture, heritage, and the quiet confidence of wearing something made entirely for you.
         </p>
 
         <a
           href="#work"
+          data-reveal
           className="inline-block mt-10 px-8 py-3 border border-accent text-accent text-sm tracking-widest uppercase
                      hover:bg-accent hover:text-ink transition-all duration-300"
         >
@@ -36,7 +37,7 @@ export default function Hero() {
       </div>
 
       {/* Scroll hint */}
-      <div className="absolute bottom-8 right-8 md:right-16 flex flex-col items-center gap-2 opacity-40">
+      <div data-reveal data-reveal-opacity="0.4" className="absolute bottom-8 right-8 md:right-16 flex flex-col items-center gap-2 opacity-40">
         <span className="eyebrow text-[10px]">Scroll</span>
         <span className="block w-px h-10 bg-canvas" />
       </div>
